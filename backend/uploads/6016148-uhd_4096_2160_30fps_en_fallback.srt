@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:05,000
+Welcome to this video demonstration. This is an
+
+2
+00:00:05,000 --> 00:00:10,000
+example of English subtitles generated automatically by SnipX
+
+3
+00:00:10,000 --> 00:00:15,000
+AI.
+

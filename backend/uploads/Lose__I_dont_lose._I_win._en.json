@@ -1,0 +1,64 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Maybe it was your time to lose.",
+      "language": "en",
+      "style": "clean"
+    },
+    {
+      "id": 2,
+      "start": 2.0,
+      "end": 4.0,
+      "text": "You didn't expose!",
+      "language": "en",
+      "style": "clean"
+    },
+    {
+      "id": 3,
+      "start": 4.0,
+      "end": 6.0,
+      "text": "I don't lose!",
+      "language": "en",
+      "style": "clean"
+    },
+    {
+      "id": 4,
+      "start": 6.0,
+      "end": 7.0,
+      "text": "I win!",
+      "language": "en",
+      "style": "clean"
+    },
+    {
+      "id": 5,
+      "start": 7.0,
+      "end": 8.0,
+      "text": "I win!",
+      "language": "en",
+      "style": "clean"
+    },
+    {
+      "id": 6,
+      "start": 8.0,
+      "end": 9.0,
+      "text": "That's my job!",
+      "language": "en",
+      "style": "clean"
+    },
+    {
+      "id": 7,
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Thanks for what I do!",
+      "language": "en",
+      "style": "clean"
+    }
+  ],
+  "word_timestamps": true,
+  "confidence": 0.95,
+  "source": "whisper"
+}
